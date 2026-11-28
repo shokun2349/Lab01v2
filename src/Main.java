@@ -5,11 +5,8 @@ public class Main {
             joshua.forward(15);
             joshua.left(15);
         }
-        joshua.home();
-        joshua.forward(75);
-        joshua.left(135);
-        joshua.forward(75);
-        joshua.home();
+        joshua.forward(40);
+
 
     }
 }
