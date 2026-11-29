@@ -36,5 +36,16 @@ public class Main {
         joshua.forward(20);
         joshua.right(90);
         joshua.forward(200);
+        joshua.right(90);
+        joshua.forward(20);
+        joshua.up();
+        joshua.right(90);
+        joshua.forward(200);
+        joshua.down();
+        for(int k = 0; k < 4; k++){
+            joshua.penColor("red");
+            joshua.forward(20);
+            joshua.right(90);
+        }
     }
 }
